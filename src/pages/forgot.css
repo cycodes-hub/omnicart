@@ -1,0 +1,80 @@
+/* Whole container */
+.forgot-container {
+  width: 402px;
+  height: 874px;
+  margin: 0 auto;
+  padding-top: 80px;
+  background: linear-gradient(180deg, #0e3a4d, #174d63, #133a4d);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  border-radius: 20px;
+}
+
+/* Title */
+.forgot-container h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+/* Description text */
+.forgot-container p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Form layout */
+.forgot-container form {
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Labels */
+.forgot-container label {
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+
+/* Email input */
+.forgot-container input {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  background: #e2c5c5;
+  font-size: 15px;
+}
+
+/* Button */
+.forgot-btn {
+  width: 100%;
+  padding: 12px;
+  background: #1f2a32;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: .2s ease;
+}
+
+.forgot-btn:hover {
+  background: #2f3e47;
+}
+
+/* Back to login text */
+.back-login {
+  margin-top: 25px;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+  color: #dcdcdc;
+}
+
+.back-login:hover {
+  color: white;
+}

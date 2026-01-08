@@ -1,0 +1,183 @@
+/* =====================
+   BASE
+===================== */
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+#placeOrderPage {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #203a43, #0f2027);
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* =====================
+   HEADER
+===================== */
+.po-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.po-back {
+  width: 28px;
+  cursor: pointer;
+}
+
+.po-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* =====================
+   PRODUCT BOX
+===================== */
+.po-product-box {
+  display: flex;
+  gap: 15px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(16px);
+  border-radius: 22px;
+  padding: 15px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.4);
+}
+
+.po-product-img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+}
+
+.po-info {
+  flex: 1;
+}
+
+.po-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.po-desc {
+  font-size: 13px;
+  opacity: 0.75;
+  margin: 4px 0;
+}
+
+.po-price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #00ffd5;
+}
+
+.po-qty {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* =====================
+   SECTION TITLE
+===================== */
+.po-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+/* =====================
+   PAYMENT OPTIONS
+===================== */
+.po-payment-options {
+  display: flex;
+  gap: 12px;
+}
+
+.po-pay,
+.po-pay-active {
+  flex: 1;
+  padding: 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.po-pay {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.po-pay:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.po-pay-active {
+  background: linear-gradient(135deg, #00ffd5, #00bfa6);
+  color: #000;
+  box-shadow: 0 10px 30px rgba(0,255,213,0.45);
+}
+
+/* =====================
+   SUMMARY
+===================== */
+.po-summary-box {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 16px;
+  font-size: 13px;
+}
+
+.po-summary-box p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.po-summary-box hr {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin: 10px 0;
+}
+
+.po-total {
+  font-size: 15px;
+  font-weight: 700;
+  color: #00ffd5;
+}
+
+/* =====================
+   PLACE ORDER BUTTON
+===================== */
+.po-order-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 15px;
+  border-radius: 20px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #00ffd5, #00bfa6);
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.po-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(0,255,213,0.45);
+}
+
+.po-order-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

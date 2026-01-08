@@ -1,0 +1,208 @@
+/* =====================
+   BASE
+===================== */
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+#storePage {
+  min-height: 100vh;
+  padding: 20px;
+  background: radial-gradient(circle at top, #203a43, #0f2027);
+  color: #fff;
+}
+
+/* =====================
+   HEADER
+===================== */
+.store-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(14px);
+  padding: 15px;
+  border-radius: 18px;
+}
+
+.store-back {
+  width: 28px;
+  cursor: pointer;
+}
+
+.store-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00ffd5, #00bfa6);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.store-name-wrap h2 {
+  font-size: 18px;
+}
+
+.store-ratings {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* =====================
+   STORE BUTTONS
+===================== */
+.store-buttons {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.store-chat,
+.store-follow {
+  flex: 1;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* CHAT */
+.store-chat {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+/* FOLLOW */
+.store-follow {
+  background: linear-gradient(135deg, #00ffd5, #00bfa6);
+  color: #000;
+}
+
+.store-follow.following {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+}
+
+.store-chat:hover,
+.store-follow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* =====================
+   CATEGORY FILTER
+===================== */
+.category-row {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.category-row button {
+  padding: 8px 18px;
+  border-radius: 30px;
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.category-row button.active {
+  background: #00ffd5;
+  color: #000;
+  font-weight: 600;
+}
+
+.category-row button:hover {
+  background: rgba(0,255,213,0.4);
+}
+
+/* =====================
+   SECTION TITLE
+===================== */
+.store-section-title {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+/* =====================
+   PRODUCT GRID
+===================== */
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+/* PRODUCT CARD */
+.store-card {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.store-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.store-prod-img {
+  width: 100%;
+  height: 130px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.store-prod-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.store-prod-price {
+  font-size: 14px;
+  font-weight: 600;
+  color: #00ffd5;
+  margin: 5px 0 10px;
+}
+
+/* ADD TO CART */
+.store-add-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #00ffd5, #00bfa6);
+  color: #000;
+  transition: 0.3s;
+}
+
+.store-add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 600px) {
+  .store-buttons {
+    flex-direction: column;
+  }
+}
